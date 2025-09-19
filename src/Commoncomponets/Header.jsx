@@ -19,7 +19,7 @@ export default function Header() {
 
                 <div className="logo max-w-[10%]  py-[30px] px-[20px] ">
                     <Link to={"/"}>
-                        <img src="src\assets\blinkitlogo.svg" alt="Logo" />
+                        <img src="\Images\logo.jpeg" alt="Logo" />
                     </Link>
                 </div>
 
